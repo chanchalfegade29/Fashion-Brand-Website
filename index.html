@@ -1,0 +1,1504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mahi Fashion - Premium Ladies Boutique. Discover elegant sarees, kurtis, dresses and western wear for the modern woman.">
+    <title>Mahi Fashion | Premium Ladies Boutique</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">M</div>
+            <div class="loader-text">Mahi Fashion</div>
+            <div class="loader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo" onclick="showSection('home'); return false;">
+                    <img src="Logo.jpg" alt="Mahi Fashion Logo" class="logo-img">
+                    <div class="logo-text">
+                        <span class="logo-brand">Mahi Fashion</span>
+                        <span class="logo-tagline">Luxury Boutique</span>
+                    </div>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="#" class="nav-link active" data-section="home" onclick="showSection('home'); return false;">Home</a></li>
+                    <li><a href="#" class="nav-link" data-section="shop" onclick="showSection('shop'); return false;">Shop</a></li>
+                    <li><a href="#" class="nav-link" data-section="collections" onclick="showSection('collections'); return false;">Collections</a></li>
+                    <li><a href="#" class="nav-link" data-section="about" onclick="showSection('about'); return false;">About</a></li>
+                    <li><a href="#" class="nav-link" data-section="contact" onclick="showSection('contact'); return false;">Contact</a></li>
+                </ul>
+                
+                <div class="nav-icons">
+                    <button class="nav-icon search-toggle" aria-label="Search">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <a href="#" class="nav-icon wishlist-icon" aria-label="Wishlist">
+                        <i class="fas fa-heart"></i>
+                        <span class="icon-badge wishlist-count">0</span>
+                    </a>
+                    <a href="#" class="nav-icon cart-icon" aria-label="Shopping Cart">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="icon-badge cart-count">0</span>
+                    </a>
+                </div>
+                
+                <button class="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+        
+        <!-- Search Overlay -->
+        <div class="search-overlay">
+            <div class="search-container">
+                <form class="search-form">
+                    <input type="text" class="search-input" placeholder="Search for products...">
+                    <button type="submit" class="search-btn"><i class="fas fa-search"></i></button>
+                </form>
+                <button class="search-close"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================
+         HOME SECTION
+         ============================================ -->
+    <main id="home-section" class="page-section active">
+        
+        <!-- Hero Section -->
+        <section class="hero" id="heroSection">
+            <div class="hero-bg">
+                <div class="hero-bg-overlay"></div>
+                <div class="hero-bg-pattern"></div>
+                <!-- Animated gradient mesh -->
+                <div class="gradient-mesh"></div>
+                <!-- Spotlight that follows cursor -->
+                <div class="spotlight" id="spotlight"></div>
+                <!-- Animated floating elements -->
+                <div class="floating-elements">
+                    <div class="floating-shape shape-1"></div>
+                    <div class="floating-shape shape-2"></div>
+                    <div class="floating-shape shape-3"></div>
+                    <div class="floating-shape shape-4"></div>
+                    <div class="floating-shape shape-5"></div>
+                    <div class="floating-shape shape-6"></div>
+                </div>
+                <!-- Glowing orbs -->
+                <div class="glowing-orbs">
+                    <div class="orb orb-1"></div>
+                    <div class="orb orb-2"></div>
+                    <div class="orb orb-3"></div>
+                </div>
+                <!-- Animated particles -->
+                <div class="particles" id="particles"></div>
+                <!-- Sparkle effects container -->
+                <div class="sparkles" id="sparkles"></div>
+            </div>
+            <!-- Hero Image Slider -->
+            <div class="hero-slider">
+                <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&h=1080&fit=crop')"></div>
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=1920&h=1080&fit=crop')"></div>
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?w=1920&h=1080&fit=crop')"></div>
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=1920&h=1080&fit=crop')"></div>
+            </div>
+            <!-- Ripple effect container -->
+            <div class="ripple-container" id="rippleContainer"></div>
+            <div class="hero-content" id="heroContent">
+                <span class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    <span class="line animated-line"></span>
+                    <span class="typewriter" id="heroSubtitle"></span>
+                    <span class="line animated-line"></span>
+                </span>
+                <h1 class="hero-title split-text" data-aos="fade-up" data-aos-delay="400">
+                    <span class="title-line">
+                        <span class="title-word" style="--delay: 0">Redefining</span>
+                    </span>
+                    <span class="title-line">
+                        <span class="highlight title-word glitch-text" style="--delay: 1" data-text="Women's Fashion">Women's Fashion</span>
+                    </span>
+                </h1>
+                <p class="hero-description reveal-text" data-aos="fade-up" data-aos-delay="600">
+                    Discover our exquisite collection of handpicked ethnic and contemporary fashion 
+                    designed for the modern, confident woman.
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="800">
+                    <a href="#" class="btn btn-primary btn-glow btn-magnetic btn-ripple" onclick="showSection('shop'); return false;">
+                        <span class="btn-text">Shop Now</span>
+                        <span class="btn-shine"></span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#" class="btn btn-secondary btn-magnetic btn-ripple" onclick="showSection('collections'); return false;">
+                        <span class="btn-text">View Collection</span>
+                        <span class="btn-shine"></span>
+                    </a>
+                </div>
+                <div class="hero-features" data-aos="fade-up" data-aos-delay="1000">
+                    <div class="hero-feature hover-lift">
+                        <div class="feature-icon pulse-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <span>Premium Quality</span>
+                    </div>
+                    <div class="hero-feature hover-lift">
+                        <div class="feature-icon pulse-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <span>Free Shipping</span>
+                    </div>
+                    <div class="hero-feature hover-lift">
+                        <div class="feature-icon pulse-icon">
+                            <i class="fas fa-undo"></i>
+                        </div>
+                        <span>Easy Returns</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Slider Navigation -->
+            <div class="hero-slider-nav">
+                <button class="slider-dot active" data-slide="0"></button>
+                <button class="slider-dot" data-slide="1"></button>
+                <button class="slider-dot" data-slide="2"></button>
+                <button class="slider-dot" data-slide="3"></button>
+            </div>
+            <div class="hero-scroll">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+            <div class="hero-social">
+                <a href="#" class="social-link magnetic-social"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-link magnetic-social"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-link magnetic-social"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+            <!-- Mouse follower with trail -->
+            <div class="mouse-follower" id="mouseFollower"></div>
+            <div class="cursor-trail" id="cursorTrail"></div>
+        </section>
+
+        <!-- Brand Highlights -->
+        <section class="brand-highlights">
+            <div class="container">
+                <div class="highlights-wrapper" data-aos="fade-up">
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i class="fas fa-star"></i></div>
+                        <h4>Quality</h4>
+                        <p>Premium fabrics & craftsmanship</p>
+                    </div>
+                    <div class="highlight-divider"></div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i class="fas fa-palette"></i></div>
+                        <h4>Style</h4>
+                        <p>Latest trends & timeless elegance</p>
+                    </div>
+                    <div class="highlight-divider"></div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i class="fas fa-crown"></i></div>
+                        <h4>Elegance</h4>
+                        <p>Designs that make you shine</p>
+                    </div>
+                    <div class="highlight-divider"></div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i class="fas fa-heart"></i></div>
+                        <h4>Trust</h4>
+                        <p>10,000+ happy customers</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Categories -->
+        <section class="section categories">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">Explore Our World</span>
+                    <h2 class="section-title">Featured Collections</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="categories-grid">
+                    <a href="#" class="category-card" data-aos="fade-up" data-aos-delay="100" onclick="showSection('shop'); return false;">
+                        <div class="category-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&h=750&fit=crop" alt="Sarees Collection" class="category-image">
+                        </div>
+                        <div class="category-overlay">
+                            <span class="category-count">120+ Designs</span>
+                            <h3 class="category-name">Sarees</h3>
+                            <span class="category-cta">Explore <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                    
+                    <a href="#" class="category-card" data-aos="fade-up" data-aos-delay="200" onclick="showSection('shop'); return false;">
+                        <div class="category-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=600&h=750&fit=crop" alt="Kurtis Collection" class="category-image">
+                        </div>
+                        <div class="category-overlay">
+                            <span class="category-count">85+ Styles</span>
+                            <h3 class="category-name">Kurtis</h3>
+                            <span class="category-cta">Explore <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                    
+                    <a href="#" class="category-card" data-aos="fade-up" data-aos-delay="300" onclick="showSection('shop'); return false;">
+                        <div class="category-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&h=750&fit=crop" alt="Dresses Collection" class="category-image">
+                        </div>
+                        <div class="category-overlay">
+                            <span class="category-count">60+ Pieces</span>
+                            <h3 class="category-name">Dresses</h3>
+                            <span class="category-cta">Explore <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                    
+                    <a href="#" class="category-card" data-aos="fade-up" data-aos-delay="400" onclick="showSection('shop'); return false;">
+                        <div class="category-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&h=750&fit=crop" alt="Western Wear Collection" class="category-image">
+                        </div>
+                        <div class="category-overlay">
+                            <span class="category-count">75+ Options</span>
+                            <h3 class="category-name">Western Wear</h3>
+                            <span class="category-cta">Explore <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Arrivals -->
+        <section class="section new-arrivals">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">Just Landed</span>
+                    <h2 class="section-title">New Arrivals</h2>
+                    <div class="section-line"></div>
+                    <p class="section-description">
+                        Be the first to discover our latest collection of stunning pieces
+                    </p>
+                </div>
+                
+                <div class="products-grid" data-aos="fade-up">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-badges">
+                            <span class="product-badge new">New</span>
+                        </div>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=500&h=650&fit=crop" alt="Royal Silk Banarasi Saree" class="product-image">
+                            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500&h=650&fit=crop" alt="Royal Silk Banarasi Saree" class="product-image-hover">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn" data-product="1">
+                                    <i class="fas fa-eye"></i>
+                                    <span>Quick View</span>
+                                </button>
+                                <button class="action-btn add-cart-btn">
+                                    <i class="fas fa-shopping-bag"></i>
+                                    <span>Add to Cart</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Sarees</span>
+                            <h4 class="product-name">Royal Silk Banarasi Saree</h4>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(48)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">₹4,999</span>
+                                <span class="original-price">₹6,499</span>
+                                <span class="discount">23% off</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-badges">
+                            <span class="product-badge trending">Trending</span>
+                        </div>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?w=500&h=650&fit=crop" alt="Embroidered Anarkali Kurti" class="product-image">
+                            <img src="https://images.unsplash.com/photo-1583391733975-1b06eb6c6d35?w=500&h=650&fit=crop" alt="Embroidered Anarkali Kurti" class="product-image-hover">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn" data-product="2">
+                                    <i class="fas fa-eye"></i>
+                                    <span>Quick View</span>
+                                </button>
+                                <button class="action-btn add-cart-btn">
+                                    <i class="fas fa-shopping-bag"></i>
+                                    <span>Add to Cart</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Kurtis</span>
+                            <h4 class="product-name">Embroidered Anarkali Kurti</h4>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(92)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">₹2,499</span>
+                                <span class="original-price">₹3,299</span>
+                                <span class="discount">24% off</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500&h=650&fit=crop" alt="Elegant Floral Maxi Dress" class="product-image">
+                            <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=500&h=650&fit=crop" alt="Elegant Floral Maxi Dress" class="product-image-hover">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn" data-product="3">
+                                    <i class="fas fa-eye"></i>
+                                    <span>Quick View</span>
+                                </button>
+                                <button class="action-btn add-cart-btn">
+                                    <i class="fas fa-shopping-bag"></i>
+                                    <span>Add to Cart</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Dresses</span>
+                            <h4 class="product-name">Elegant Floral Maxi Dress</h4>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(35)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">₹3,199</span>
+                                <span class="original-price">₹4,299</span>
+                                <span class="discount">26% off</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-badges">
+                            <span class="product-badge bestseller">Bestseller</span>
+                        </div>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=500&h=650&fit=crop" alt="Designer Palazzo Set" class="product-image">
+                            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=650&fit=crop" alt="Designer Palazzo Set" class="product-image-hover">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn" data-product="4">
+                                    <i class="fas fa-eye"></i>
+                                    <span>Quick View</span>
+                                </button>
+                                <button class="action-btn add-cart-btn">
+                                    <i class="fas fa-shopping-bag"></i>
+                                    <span>Add to Cart</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Western Wear</span>
+                            <h4 class="product-name">Designer Palazzo Set</h4>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(127)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">₹2,799</span>
+                                <span class="original-price">₹3,999</span>
+                                <span class="discount">30% off</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section-cta" data-aos="fade-up">
+                    <a href="#" class="btn btn-primary" onclick="showSection('shop'); return false;">
+                        View All Products
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promotional Banner -->
+        <section class="promo-banner" data-aos="fade-up">
+            <div class="promo-content">
+                <span class="promo-subtitle">Limited Time Offer</span>
+                <h2 class="promo-title">Get 30% Off on Your First Order</h2>
+                <p class="promo-description">Use code <strong>MAHI30</strong> at checkout</p>
+                <a href="#" class="btn btn-gold" onclick="showSection('shop'); return false;">
+                    Shop Now
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="promo-decoration">
+                <div class="promo-circle"></div>
+                <div class="promo-circle"></div>
+                <div class="promo-circle"></div>
+            </div>
+        </section>
+
+        <!-- Trending Products -->
+        <section class="section trending">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">Customer Favorites</span>
+                    <h2 class="section-title">Trending Now</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="trending-tabs" data-aos="fade-up">
+                    <button class="trend-tab active" data-category="all">All</button>
+                    <button class="trend-tab" data-category="sarees">Sarees</button>
+                    <button class="trend-tab" data-category="kurtis">Kurtis</button>
+                    <button class="trend-tab" data-category="dresses">Dresses</button>
+                    <button class="trend-tab" data-category="western">Western</button>
+                </div>
+                
+                <div class="products-grid trending-grid" data-aos="fade-up">
+                    <!-- Product 5 -->
+                    <div class="product-card" data-category="sarees">
+                        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500&h=650&fit=crop" alt="Chanderi Cotton Saree" class="product-image">
+                            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=500&h=650&fit=crop" alt="Chanderi Cotton Saree" class="product-image-hover">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn"><i class="fas fa-eye"></i><span>Quick View</span></button>
+                                <button class="action-btn add-cart-btn"><i class="fas fa-shopping-bag"></i><span>Add to Cart</span></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Sarees</span>
+                            <h4 class="product-name">Chanderi Cotton Saree</h4>
+                            <div class="product-rating">
+                                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                <span class="rating-count">(73)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">₹3,499</span>
+                                <span class="original-price">₹4,999</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 6 -->
+                    <div class="product-card" data-category="kurtis">
+                        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1583391733975-1b06eb6c6d35?w=500&h=650&fit=crop" alt="Printed Cotton Kurti" class="product-image">
+                            <img src="https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?w=500&h=650&fit=crop" alt="Printed Cotton Kurti" class="product-image-hover">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn"><i class="fas fa-eye"></i><span>Quick View</span></button>
+                                <button class="action-btn add-cart-btn"><i class="fas fa-shopping-bag"></i><span>Add to Cart</span></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Kurtis</span>
+                            <h4 class="product-name">Printed Cotton Kurti</h4>
+                            <div class="product-rating">
+                                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                                <span class="rating-count">(56)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">₹1,299</span>
+                                <span class="original-price">₹1,899</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 7 -->
+                    <div class="product-card" data-category="dresses">
+                        <div class="product-badges"><span class="product-badge new">New</span></div>
+                        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=500&h=650&fit=crop" alt="Bohemian Summer Dress" class="product-image">
+                            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500&h=650&fit=crop" alt="Bohemian Summer Dress" class="product-image-hover">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn"><i class="fas fa-eye"></i><span>Quick View</span></button>
+                                <button class="action-btn add-cart-btn"><i class="fas fa-shopping-bag"></i><span>Add to Cart</span></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Dresses</span>
+                            <h4 class="product-name">Bohemian Summer Dress</h4>
+                            <div class="product-rating">
+                                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                                <span class="rating-count">(41)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">₹2,899</span>
+                                <span class="original-price">₹3,799</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 8 -->
+                    <div class="product-card" data-category="western">
+                        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=650&fit=crop" alt="Casual Co-ord Set" class="product-image">
+                            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=500&h=650&fit=crop" alt="Casual Co-ord Set" class="product-image-hover">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn"><i class="fas fa-eye"></i><span>Quick View</span></button>
+                                <button class="action-btn add-cart-btn"><i class="fas fa-shopping-bag"></i><span>Add to Cart</span></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Western Wear</span>
+                            <h4 class="product-name">Casual Co-ord Set</h4>
+                            <div class="product-rating">
+                                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                <span class="rating-count">(89)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">₹1,999</span>
+                                <span class="original-price">₹2,799</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instagram Gallery -->
+        <section class="section instagram-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">Get Inspired</span>
+                    <h2 class="section-title">Follow Us on Instagram</h2>
+                    <div class="section-line"></div>
+                    <p class="section-description">@mahifashion_boutique</p>
+                </div>
+                
+                <div class="instagram-grid" data-aos="fade-up">
+                    <a href="#" class="insta-item">
+                        <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=400&h=400&fit=crop" alt="Instagram Post">
+                        <div class="insta-overlay">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </a>
+                    <a href="#" class="insta-item">
+                        <img src="https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?w=400&h=400&fit=crop" alt="Instagram Post">
+                        <div class="insta-overlay">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </a>
+                    <a href="#" class="insta-item">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=400&fit=crop" alt="Instagram Post">
+                        <div class="insta-overlay">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </a>
+                    <a href="#" class="insta-item">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=400&fit=crop" alt="Instagram Post">
+                        <div class="insta-overlay">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </a>
+                    <a href="#" class="insta-item">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=400&fit=crop" alt="Instagram Post">
+                        <div class="insta-overlay">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </a>
+                    <a href="#" class="insta-item">
+                        <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&h=400&fit=crop" alt="Instagram Post">
+                        <div class="insta-overlay">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section testimonials">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">What They Say</span>
+                    <h2 class="section-title">Customer Love</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="testimonials-slider" data-aos="fade-up">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Absolutely love the quality and designs! The saree I purchased was even more beautiful in person. Will definitely shop again!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Priya Sharma">
+                            <div class="author-info">
+                                <h5>Priya Sharma</h5>
+                                <span>Delhi</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The best boutique experience online! Fast shipping, premium packaging, and the kurti fits perfectly. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop" alt="Ananya Patel">
+                            <div class="author-info">
+                                <h5>Ananya Patel</h5>
+                                <span>Mumbai</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonial-text">"Found my perfect wedding outfit here! The attention to detail and craftsmanship is outstanding. Thank you Mahi Fashion!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop" alt="Sneha Reddy">
+                            <div class="author-info">
+                                <h5>Sneha Reddy</h5>
+                                <span>Hyderabad</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter" data-aos="fade-up">
+            <div class="container">
+                <div class="newsletter-content">
+                    <div class="newsletter-text">
+                        <h3>Join the Mahi Family</h3>
+                        <p>Subscribe to get exclusive offers, fashion tips, and early access to new arrivals</p>
+                    </div>
+                    <form class="newsletter-form">
+                        <div class="input-wrapper">
+                            <input type="email" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn btn-primary">
+                                Subscribe
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        <p class="form-note">By subscribing, you agree to our Privacy Policy</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================
+         SHOP SECTION
+         ============================================ -->
+    <main id="shop-section" class="page-section">
+        <section class="page-hero shop-hero">
+            <div class="page-hero-content">
+                <h1>Our Collection</h1>
+                <nav class="breadcrumb">
+                    <a href="#" onclick="showSection('home'); return false;">Home</a>
+                    <span>/</span>
+                    <span>Shop</span>
+                </nav>
+            </div>
+        </section>
+        
+        <section class="shop-content">
+            <div class="container">
+                <div class="shop-layout">
+                    <!-- Filters Sidebar -->
+                    <aside class="shop-sidebar">
+                        <div class="filter-section">
+                            <h4 class="filter-title">Categories</h4>
+                            <ul class="filter-list">
+                                <li><label><input type="checkbox" checked> All Products <span>(340)</span></label></li>
+                                <li><label><input type="checkbox"> Sarees <span>(120)</span></label></li>
+                                <li><label><input type="checkbox"> Kurtis <span>(85)</span></label></li>
+                                <li><label><input type="checkbox"> Dresses <span>(60)</span></label></li>
+                                <li><label><input type="checkbox"> Western Wear <span>(75)</span></label></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="filter-section">
+                            <h4 class="filter-title">Price Range</h4>
+                            <div class="price-range">
+                                <input type="range" min="500" max="10000" value="5000" class="price-slider">
+                                <div class="price-inputs">
+                                    <span>₹500</span>
+                                    <span>₹10,000</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-section">
+                            <h4 class="filter-title">Size</h4>
+                            <div class="size-filters">
+                                <label class="size-option"><input type="checkbox"> XS</label>
+                                <label class="size-option"><input type="checkbox"> S</label>
+                                <label class="size-option"><input type="checkbox" checked> M</label>
+                                <label class="size-option"><input type="checkbox"> L</label>
+                                <label class="size-option"><input type="checkbox"> XL</label>
+                                <label class="size-option"><input type="checkbox"> XXL</label>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-section">
+                            <h4 class="filter-title">Color</h4>
+                            <div class="color-filters">
+                                <button class="color-option" style="background: #722F37" title="Wine"></button>
+                                <button class="color-option" style="background: #1a1a1a" title="Black"></button>
+                                <button class="color-option" style="background: #D4AF37" title="Gold"></button>
+                                <button class="color-option active" style="background: #B76E79" title="Rose"></button>
+                                <button class="color-option" style="background: #4A5568" title="Grey"></button>
+                                <button class="color-option" style="background: #2D5A27" title="Green"></button>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-primary btn-block">Apply Filters</button>
+                    </aside>
+                    
+                    <!-- Products Grid -->
+                    <div class="shop-products">
+                        <div class="shop-toolbar">
+                            <p class="results-count">Showing <strong>1-12</strong> of <strong>340</strong> products</p>
+                            <div class="toolbar-actions">
+                                <select class="sort-select">
+                                    <option>Sort by: Featured</option>
+                                    <option>Price: Low to High</option>
+                                    <option>Price: High to Low</option>
+                                    <option>Newest First</option>
+                                    <option>Best Selling</option>
+                                </select>
+                                <div class="view-options">
+                                    <button class="view-btn active"><i class="fas fa-th"></i></button>
+                                    <button class="view-btn"><i class="fas fa-list"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="products-grid shop-grid">
+                            <!-- Product Cards -->
+                            <div class="product-card">
+                                <div class="product-badges"><span class="product-badge new">New</span></div>
+                                <button class="product-wishlist"><i class="far fa-heart"></i></button>
+                                <div class="product-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=500&h=650&fit=crop" alt="Product" class="product-image">
+                                    <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500&h=650&fit=crop" alt="Product" class="product-image-hover">
+                                    <div class="product-actions">
+                                        <button class="action-btn quick-view-btn"><i class="fas fa-eye"></i><span>Quick View</span></button>
+                                        <button class="action-btn add-cart-btn"><i class="fas fa-shopping-bag"></i><span>Add to Cart</span></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <span class="product-category">Sarees</span>
+                                    <h4 class="product-name">Royal Silk Banarasi Saree</h4>
+                                    <div class="product-rating">
+                                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                                        <span class="rating-count">(48)</span>
+                                    </div>
+                                    <div class="product-price">
+                                        <span class="current-price">₹4,999</span>
+                                        <span class="original-price">₹6,499</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="product-card">
+                                <button class="product-wishlist"><i class="far fa-heart"></i></button>
+                                <div class="product-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?w=500&h=650&fit=crop" alt="Product" class="product-image">
+                                    <img src="https://images.unsplash.com/photo-1583391733975-1b06eb6c6d35?w=500&h=650&fit=crop" alt="Product" class="product-image-hover">
+                                    <div class="product-actions">
+                                        <button class="action-btn quick-view-btn"><i class="fas fa-eye"></i><span>Quick View</span></button>
+                                        <button class="action-btn add-cart-btn"><i class="fas fa-shopping-bag"></i><span>Add to Cart</span></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <span class="product-category">Kurtis</span>
+                                    <h4 class="product-name">Embroidered Anarkali Kurti</h4>
+                                    <div class="product-rating">
+                                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                        <span class="rating-count">(92)</span>
+                                    </div>
+                                    <div class="product-price">
+                                        <span class="current-price">₹2,499</span>
+                                        <span class="original-price">₹3,299</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="product-card">
+                                <div class="product-badges"><span class="product-badge trending">Trending</span></div>
+                                <button class="product-wishlist"><i class="far fa-heart"></i></button>
+                                <div class="product-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500&h=650&fit=crop" alt="Product" class="product-image">
+                                    <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=500&h=650&fit=crop" alt="Product" class="product-image-hover">
+                                    <div class="product-actions">
+                                        <button class="action-btn quick-view-btn"><i class="fas fa-eye"></i><span>Quick View</span></button>
+                                        <button class="action-btn add-cart-btn"><i class="fas fa-shopping-bag"></i><span>Add to Cart</span></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <span class="product-category">Dresses</span>
+                                    <h4 class="product-name">Elegant Floral Maxi Dress</h4>
+                                    <div class="product-rating">
+                                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                                        <span class="rating-count">(35)</span>
+                                    </div>
+                                    <div class="product-price">
+                                        <span class="current-price">₹3,199</span>
+                                        <span class="original-price">₹4,299</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="product-card">
+                                <button class="product-wishlist"><i class="far fa-heart"></i></button>
+                                <div class="product-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=500&h=650&fit=crop" alt="Product" class="product-image">
+                                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=650&fit=crop" alt="Product" class="product-image-hover">
+                                    <div class="product-actions">
+                                        <button class="action-btn quick-view-btn"><i class="fas fa-eye"></i><span>Quick View</span></button>
+                                        <button class="action-btn add-cart-btn"><i class="fas fa-shopping-bag"></i><span>Add to Cart</span></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <span class="product-category">Western Wear</span>
+                                    <h4 class="product-name">Designer Palazzo Set</h4>
+                                    <div class="product-rating">
+                                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                        <span class="rating-count">(127)</span>
+                                    </div>
+                                    <div class="product-price">
+                                        <span class="current-price">₹2,799</span>
+                                        <span class="original-price">₹3,999</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="product-card">
+                                <div class="product-badges"><span class="product-badge bestseller">Bestseller</span></div>
+                                <button class="product-wishlist"><i class="far fa-heart"></i></button>
+                                <div class="product-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500&h=650&fit=crop" alt="Product" class="product-image">
+                                    <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=500&h=650&fit=crop" alt="Product" class="product-image-hover">
+                                    <div class="product-actions">
+                                        <button class="action-btn quick-view-btn"><i class="fas fa-eye"></i><span>Quick View</span></button>
+                                        <button class="action-btn add-cart-btn"><i class="fas fa-shopping-bag"></i><span>Add to Cart</span></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <span class="product-category">Sarees</span>
+                                    <h4 class="product-name">Chanderi Cotton Saree</h4>
+                                    <div class="product-rating">
+                                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                        <span class="rating-count">(73)</span>
+                                    </div>
+                                    <div class="product-price">
+                                        <span class="current-price">₹3,499</span>
+                                        <span class="original-price">₹4,999</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="product-card">
+                                <button class="product-wishlist"><i class="far fa-heart"></i></button>
+                                <div class="product-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1583391733975-1b06eb6c6d35?w=500&h=650&fit=crop" alt="Product" class="product-image">
+                                    <img src="https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?w=500&h=650&fit=crop" alt="Product" class="product-image-hover">
+                                    <div class="product-actions">
+                                        <button class="action-btn quick-view-btn"><i class="fas fa-eye"></i><span>Quick View</span></button>
+                                        <button class="action-btn add-cart-btn"><i class="fas fa-shopping-bag"></i><span>Add to Cart</span></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <span class="product-category">Kurtis</span>
+                                    <h4 class="product-name">Printed Cotton Kurti</h4>
+                                    <div class="product-rating">
+                                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                                        <span class="rating-count">(56)</span>
+                                    </div>
+                                    <div class="product-price">
+                                        <span class="current-price">₹1,299</span>
+                                        <span class="original-price">₹1,899</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Pagination -->
+                        <div class="pagination">
+                            <button class="page-btn prev" disabled><i class="fas fa-chevron-left"></i></button>
+                            <button class="page-btn active">1</button>
+                            <button class="page-btn">2</button>
+                            <button class="page-btn">3</button>
+                            <span class="page-dots">...</span>
+                            <button class="page-btn">12</button>
+                            <button class="page-btn next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================
+         COLLECTIONS SECTION
+         ============================================ -->
+    <main id="collections-section" class="page-section">
+        <section class="page-hero collections-hero">
+            <div class="page-hero-content">
+                <h1>Our Collections</h1>
+                <nav class="breadcrumb">
+                    <a href="#" onclick="showSection('home'); return false;">Home</a>
+                    <span>/</span>
+                    <span>Collections</span>
+                </nav>
+            </div>
+        </section>
+        
+        <section class="collections-content">
+            <div class="container">
+                <div class="collection-cards">
+                    <div class="collection-card" data-aos="fade-up">
+                        <div class="collection-image">
+                            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=800&h=600&fit=crop" alt="Bridal Collection">
+                        </div>
+                        <div class="collection-info">
+                            <span class="collection-tag">Premium</span>
+                            <h3>Bridal Collection</h3>
+                            <p>Exquisite bridal sarees and lehengas for your special day. Each piece crafted with love and attention to detail.</p>
+                            <a href="#" class="btn btn-primary" onclick="showSection('shop'); return false;">Explore Collection</a>
+                        </div>
+                    </div>
+                    
+                    <div class="collection-card reverse" data-aos="fade-up">
+                        <div class="collection-image">
+                            <img src="https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?w=800&h=600&fit=crop" alt="Festive Collection">
+                        </div>
+                        <div class="collection-info">
+                            <span class="collection-tag">New Season</span>
+                            <h3>Festive Collection</h3>
+                            <p>Celebrate every occasion in style with our vibrant festive collection. From Diwali to Eid, we have you covered.</p>
+                            <a href="#" class="btn btn-primary" onclick="showSection('shop'); return false;">Explore Collection</a>
+                        </div>
+                    </div>
+                    
+                    <div class="collection-card" data-aos="fade-up">
+                        <div class="collection-image">
+                            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&h=600&fit=crop" alt="Casual Collection">
+                        </div>
+                        <div class="collection-info">
+                            <span class="collection-tag">Everyday</span>
+                            <h3>Casual Elegance</h3>
+                            <p>Comfortable yet stylish pieces for your everyday wardrobe. Look effortlessly chic wherever you go.</p>
+                            <a href="#" class="btn btn-primary" onclick="showSection('shop'); return false;">Explore Collection</a>
+                        </div>
+                    </div>
+                    
+                    <div class="collection-card reverse" data-aos="fade-up">
+                        <div class="collection-image">
+                            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&h=600&fit=crop" alt="Party Collection">
+                        </div>
+                        <div class="collection-info">
+                            <span class="collection-tag">Exclusive</span>
+                            <h3>Party Wear</h3>
+                            <p>Make heads turn with our stunning party wear collection. Designed for women who love to stand out.</p>
+                            <a href="#" class="btn btn-primary" onclick="showSection('shop'); return false;">Explore Collection</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================
+         ABOUT SECTION
+         ============================================ -->
+    <main id="about-section" class="page-section">
+        <section class="page-hero about-hero">
+            <div class="page-hero-content">
+                <h1>About Us</h1>
+                <nav class="breadcrumb">
+                    <a href="#" onclick="showSection('home'); return false;">Home</a>
+                    <span>/</span>
+                    <span>About</span>
+                </nav>
+            </div>
+        </section>
+        
+        <section class="about-content">
+            <div class="container">
+                <div class="about-intro" data-aos="fade-up">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=800&fit=crop" alt="About Mahi Fashion">
+                        <div class="about-badge">
+                            <span class="badge-number">10+</span>
+                            <span class="badge-text">Years of Excellence</span>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <span class="section-subtitle">Our Story</span>
+                        <h2>Empowering Women Through Fashion</h2>
+                        <p class="lead">Mahi Fashion was born from a simple belief: every woman deserves to feel beautiful, confident, and elegant in what she wears.</p>
+                        <p>Founded in 2015, we started as a small boutique with a passion for bringing premium quality ethnic and contemporary fashion to modern Indian women. Today, we've grown into a trusted name serving thousands of happy customers across the country.</p>
+                        <p>Our carefully curated collection features handpicked designs from skilled artisans, combining traditional craftsmanship with contemporary aesthetics. Every piece in our collection tells a story of dedication, quality, and timeless style.</p>
+                        <div class="about-signature">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop" alt="Founder">
+                            <div class="signature-info">
+                                <h5>Mahi Agarwal</h5>
+                                <span>Founder & Creative Director</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-values" data-aos="fade-up">
+                    <div class="section-header">
+                        <span class="section-subtitle">What We Stand For</span>
+                        <h2 class="section-title">Our Values</h2>
+                        <div class="section-line"></div>
+                    </div>
+                    
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <div class="value-icon"><i class="fas fa-gem"></i></div>
+                            <h4>Quality First</h4>
+                            <p>We never compromise on quality. Each garment is crafted from premium fabrics and undergoes strict quality checks.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon"><i class="fas fa-heart"></i></div>
+                            <h4>Customer Love</h4>
+                            <p>Your satisfaction is our priority. We go above and beyond to ensure every shopping experience is delightful.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon"><i class="fas fa-leaf"></i></div>
+                            <h4>Sustainable Fashion</h4>
+                            <p>We're committed to ethical practices, supporting local artisans and using eco-friendly packaging.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon"><i class="fas fa-users"></i></div>
+                            <h4>Women Empowerment</h4>
+                            <p>We believe in empowering women through fashion, helping them express their unique identity with confidence.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-stats" data-aos="fade-up">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="10000">0</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="5000">0</span>
+                        <span class="stat-label">Products Delivered</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="500">0</span>
+                        <span class="stat-label">Unique Designs</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="50">0</span>
+                        <span class="stat-label">Cities Served</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================
+         CONTACT SECTION
+         ============================================ -->
+    <main id="contact-section" class="page-section">
+        <section class="page-hero contact-hero">
+            <div class="page-hero-content">
+                <h1>Contact Us</h1>
+                <nav class="breadcrumb">
+                    <a href="#" onclick="showSection('home'); return false;">Home</a>
+                    <span>/</span>
+                    <span>Contact</span>
+                </nav>
+            </div>
+        </section>
+        
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-layout" data-aos="fade-up">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <p>We'd love to hear from you! Whether you have a question about our products, need styling advice, or want to share feedback, we're here to help.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="contact-text">
+                                    <h5>Visit Our Store</h5>
+                                    <p>123 Fashion Street, Karol Bagh<br>New Delhi - 110005</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div class="contact-text">
+                                    <h5>Call Us</h5>
+                                    <p>+91 98765 43210<br>+91 11 2345 6789</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                                <div class="contact-text">
+                                    <h5>Email Us</h5>
+                                    <p>info@mahifashion.com<br>support@mahifashion.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                                <div class="contact-text">
+                                    <h5>Working Hours</h5>
+                                    <p>Mon - Sat: 10:00 AM - 8:00 PM<br>Sunday: 11:00 AM - 6:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-social">
+                            <h5>Follow Us</h5>
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                        
+                        <a href="https://wa.me/919876543210" class="whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            Chat on WhatsApp
+                        </a>
+                    </div>
+                    
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form">
+                            <h3>Send us a Message</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" placeholder="Enter your name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" placeholder="Enter your email" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="Enter your phone number">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <select id="subject">
+                                    <option value="">Select a subject</option>
+                                    <option value="order">Order Inquiry</option>
+                                    <option value="product">Product Information</option>
+                                    <option value="returns">Returns & Exchange</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" rows="5" placeholder="Write your message here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                Send Message
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="contact-map" data-aos="fade-up">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.5095891168!2d77.1892!3d28.6448!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM4JzQxLjMiTiA3N8KwMTEnMjEuMSJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================
+         PRODUCT MODAL
+         ============================================ -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-container">
+            <button class="modal-close"><i class="fas fa-times"></i></button>
+            <div class="modal-content">
+                <div class="modal-gallery">
+                    <div class="main-image">
+                        <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=800&h=1000&fit=crop" alt="Product" id="modalMainImage">
+                        <button class="zoom-btn"><i class="fas fa-search-plus"></i></button>
+                    </div>
+                    <div class="thumbnail-list">
+                        <button class="thumbnail active">
+                            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=150&h=150&fit=crop" alt="Thumbnail">
+                        </button>
+                        <button class="thumbnail">
+                            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=150&h=150&fit=crop" alt="Thumbnail">
+                        </button>
+                        <button class="thumbnail">
+                            <img src="https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?w=150&h=150&fit=crop" alt="Thumbnail">
+                        </button>
+                        <button class="thumbnail">
+                            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=150&h=150&fit=crop" alt="Thumbnail">
+                        </button>
+                    </div>
+                </div>
+                <div class="modal-details">
+                    <span class="product-category">Sarees</span>
+                    <h2 class="product-title">Royal Silk Banarasi Saree</h2>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-count">(48 Reviews)</span>
+                    </div>
+                    <div class="product-price-large">
+                        <span class="current">₹4,999</span>
+                        <span class="original">₹6,499</span>
+                        <span class="discount-tag">Save 23%</span>
+                    </div>
+                    <p class="product-description">
+                        Exquisite Banarasi silk saree featuring intricate zari work and traditional motifs. 
+                        Perfect for weddings, festivals, and special occasions. This timeless piece combines 
+                        heritage craftsmanship with contemporary elegance.
+                    </p>
+                    
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Color:</label>
+                            <div class="color-options">
+                                <button class="color-btn active" style="background: #722F37" title="Wine Red"></button>
+                                <button class="color-btn" style="background: #D4AF37" title="Gold"></button>
+                                <button class="color-btn" style="background: #1a1a1a" title="Black"></button>
+                                <button class="color-btn" style="background: #2D5A27" title="Emerald"></button>
+                            </div>
+                        </div>
+                        <div class="option-group">
+                            <label>Size:</label>
+                            <div class="size-options">
+                                <button class="size-btn">Free Size</button>
+                            </div>
+                        </div>
+                        <div class="option-group">
+                            <label>Quantity:</label>
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus"><i class="fas fa-minus"></i></button>
+                                <input type="number" value="1" min="1" max="10" class="qty-input">
+                                <button class="qty-btn plus"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-actions-large">
+                        <button class="btn btn-primary btn-block add-to-cart-btn">
+                            <i class="fas fa-shopping-bag"></i>
+                            Add to Cart
+                        </button>
+                        <button class="btn btn-gold btn-block buy-now-btn">
+                            Buy Now
+                        </button>
+                    </div>
+                    
+                    <div class="product-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-tag"></i>
+                            <span>SKU: MF-SAR-001</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-layer-group"></i>
+                            <span>Fabric: Pure Silk</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-tshirt"></i>
+                            <span>Care: Dry Clean Only</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-features">
+                        <div class="feature"><i class="fas fa-check-circle"></i> Authentic Banarasi Weave</div>
+                        <div class="feature"><i class="fas fa-check-circle"></i> Blouse Piece Included</div>
+                        <div class="feature"><i class="fas fa-check-circle"></i> Free Shipping</div>
+                        <div class="feature"><i class="fas fa-check-circle"></i> Easy 7-Day Returns</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">
+                            <img src="Logo.jpg" alt="Mahi Fashion Logo" class="footer-logo-img">
+                            <span>Mahi Fashion</span>
+                        </a>
+                        <p>Your destination for premium ethnic and contemporary fashion. We believe every woman deserves to feel beautiful and confident.</p>
+                        <div class="footer-social">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-pinterest-p"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#" onclick="showSection('home'); return false;">Home</a></li>
+                            <li><a href="#" onclick="showSection('shop'); return false;">Shop</a></li>
+                            <li><a href="#" onclick="showSection('collections'); return false;">Collections</a></li>
+                            <li><a href="#" onclick="showSection('about'); return false;">About Us</a></li>
+                            <li><a href="#" onclick="showSection('contact'); return false;">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4>Categories</h4>
+                        <ul>
+                            <li><a href="#" onclick="showSection('shop'); return false;">Sarees</a></li>
+                            <li><a href="#" onclick="showSection('shop'); return false;">Kurtis</a></li>
+                            <li><a href="#" onclick="showSection('shop'); return false;">Dresses</a></li>
+                            <li><a href="#" onclick="showSection('shop'); return false;">Western Wear</a></li>
+                            <li><a href="#" onclick="showSection('shop'); return false;">Accessories</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4>Customer Care</h4>
+                        <ul>
+                            <li><a href="#">My Account</a></li>
+                            <li><a href="#">Track Order</a></li>
+                            <li><a href="#">Shipping Policy</a></li>
+                            <li><a href="#">Returns & Refunds</a></li>
+                            <li><a href="#">FAQs</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-contact">
+                        <h4>Contact Us</h4>
+                        <div class="contact-info">
+                            <p><i class="fas fa-map-marker-alt"></i> 123 Fashion Street, Karol Bagh, New Delhi</p>
+                            <p><i class="fas fa-phone-alt"></i> +91 98765 43210</p>
+                            <p><i class="fas fa-envelope"></i> info@mahifashion.com</p>
+                        </div>
+                        <div class="payment-methods">
+                            <img src="https://cdn-icons-png.flaticon.com/128/349/349221.png" alt="Visa" title="Visa">
+                            <img src="https://cdn-icons-png.flaticon.com/128/349/349228.png" alt="Mastercard" title="Mastercard">
+                            <img src="https://cdn-icons-png.flaticon.com/128/196/196565.png" alt="PayPal" title="PayPal">
+                            <img src="https://cdn-icons-png.flaticon.com/128/5968/5968248.png" alt="GPay" title="GPay">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Mahi Fashion. All Rights Reserved. Made with <i class="fas fa-heart"></i> in India</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
